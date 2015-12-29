@@ -9,7 +9,7 @@ Should we try to foster connectivity? Or is it correlation rather than cause-and
 
 #### Motivation
 
-> ... a system that should *continue* to energize them and not take energy away from them (pg 59)
+> ... a system that should *continue* to energize them and not take energy away from them - pg 59
 
 Watch for de-motivators - there might be some quick wins.
 
