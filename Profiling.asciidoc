@@ -1,0 +1,6 @@
+[quote, Eben Freeman]
+____
+https://nylas.com/blog/performance/[Profiling Python in Production]
+
+How We Reduced CPU Usage by 80% through Python Profiling
+____
