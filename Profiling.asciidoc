@@ -1,3 +1,11 @@
+= DTrace
+
+https://blogs.oracle.com/levon/entry/python_and_dtrace_in_build
+
+= Flame graphs
+
+http://www.brendangregg.com/flamegraphs.html
+
 [quote, Eben Freeman]
 ____
 https://nylas.com/blog/performance/[Profiling Python in Production]
